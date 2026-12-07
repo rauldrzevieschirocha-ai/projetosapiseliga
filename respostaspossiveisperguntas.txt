@@ -1,0 +1,50 @@
+Projeto 1 — Pokédex (PokeAPI)
+Qual é a página principal do seu projeto?
+
+É o arquivo App.js (componente raiz do aplicativo no template blank do Expo), que renderiza a tela principal com busca, lista de clássicos e cartões dos Pokémon.
+
+Onde que seu código chama a API?
+
+Dentro da função assíncrona fetchOnePokemon(nameOrId), usando fetch("[https://pokeapi.co/api/v2/pokemon/](https://pokeapi.co/api/v2/pokemon/)...") e res.json(). Essa função é chamada ao abrir o app (via useEffect -> loadStarters) e ao clicar em Buscar (handleSearch).
+
+Qual API você está usando?
+
+A PokeAPI ([https://pokeapi.co/api/v2/pokemon/](https://pokeapi.co/api/v2/pokemon/)), uma API REST gratuita de dados de Pokémon.
+
+O que seu projeto faz?
+
+Busca e exibe Pokémon por nome ou ID, mostrando imagem oficial, tipos e estatísticas base (HP e ATK), com estados de carregamento (ActivityIndicator) e mensagem de erro caso não encontre.
+
+Projeto 2 — Quiz de Rick and Morty (The Rick and Morty API)
+Qual é a página principal do seu projeto?
+
+É o arquivo App.js, responsável por exibir a pontuação, o card da pergunta com a imagem do personagem, os botões de alternativa e o botão de próxima pergunta.
+
+Onde que seu código chama a API?
+
+Dentro da função loadPool(), chamada no useEffect inicial, usando fetch("[https://rickandmortyapi.com/api/character?page=](https://rickandmortyapi.com/api/character?page=)...") e res.json() para carregar um lote de personagens de uma página aleatória.
+
+Qual API você está usando?
+
+A The Rick and Morty API ([https://rickandmortyapi.com/api/character](https://rickandmortyapi.com/api/character)), API pública gratuita com personagens, imagens e origens da série.
+
+O que seu projeto faz?
+
+Sorteia personagens reais da série, monta perguntas de múltipla escolha sobre a origem (origin.name) de cada um, valida a resposta do jogador com feedback visual e soma +10 pontos a cada acerto.
+
+Projeto 3 — Caça-Bruxos (HP-API)
+Qual é a página principal do seu projeto?
+
+É o arquivo App.js, que reúne os filtros por casa de Hogwarts, o botão de explorar, o card do avistamento atual e a grade da coleção capturada.
+
+Onde que seu código chama a API?
+
+Dentro da função loadCharacters(), executada no useEffect quando o app inicia, usando fetch("[https://hp-api.onrender.com/api/characters](https://hp-api.onrender.com/api/characters)") e res.json() para obter a lista de personagens com foto.
+
+Qual API você está usando?
+
+A HP-API ([https://hp-api.onrender.com/api/characters](https://hp-api.onrender.com/api/characters)), API gratuita com personagens do universo Harry Potter, casas e patronos.
+
+O que seu projeto faz?
+
+Permite filtrar por casa (Gryffindor, Slytherin, Ravenclaw, Hufflepuff ou todas), sortear encontros aleatórios com nome, casa e patrono, e adicionar os personagens encontrados a uma coleção na tela sem duplicar.
